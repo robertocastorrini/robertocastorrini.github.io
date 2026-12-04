@@ -4,7 +4,7 @@
   place: "University of Pisa, Italy"
   title: "Self-consistent dynamics and the Vlasov equation in the thermostatted Lorentz gas"
   type: seminar
-  slides: "/files/vlasov-talk-pisa-2026.html"
+#slides: "/files/vlasov-talk-pisa-2026.html"
 - date: "19–22 Oct 2026"
   event: "DinAmici IX"
   place: "Scuola Normale Superiore di Pisa, Italy"
