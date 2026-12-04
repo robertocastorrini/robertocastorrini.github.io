@@ -9,7 +9,8 @@ title: "Talks"
 {% for t in site.data.talks %}
   <li>
     <strong>{{ t.event }}</strong> — {{ t.place }}<br>
-    <span class="talk-meta">{{ t.date }} · <em>{{ t.type }}</em>{% if t.video %} · [<a href="{{ t.video }}">video</a>]{% endif %}</span>
+    {% if t.title %}<em>{{ t.title }}</em><br>{% endif %}
+    <span class="talk-meta">{{ t.date }} · <em>{{ t.type }}</em>{% if t.slides %} · (<a href="{{ t.slides }}">Slides</a>){% endif %}{% if t.video %} · [<a href="{{ t.video }}">video</a>]{% endif %}</span>
   </li>
 {% endfor %}
 </ul>
