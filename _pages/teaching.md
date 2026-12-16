@@ -4,6 +4,7 @@ title: "Teaching"
 ---
 ## 2026–2027
 
+- **Analisi 2**, Ingegneria Meccanica e Energetica — University of Tuscia
 - **Fondamenti di Matematica e Fisica**, Ingegneria del Design — University of Tuscia
 - **Complementi di Matematica**, Aeronautica — University of Tuscia
 
