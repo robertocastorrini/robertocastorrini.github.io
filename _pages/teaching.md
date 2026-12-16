@@ -2,6 +2,10 @@
 permalink: /teaching/
 title: "Teaching"
 ---
+## 2026–2027
+
+- **Fondamenti di Matematica e Fisica**, Ingegneria del Design — University of Tuscia
+- **Complementi di Matematica**, Aeronautica — University of Tuscia
 
 ## 2025–2026
 
